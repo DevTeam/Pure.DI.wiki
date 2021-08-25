@@ -1,4 +1,4 @@
-# Project templates
+# Project templates [![NuGet](https://buildstats.info/nuget/Pure.DI.Templates)](https://www.nuget.org/packages/Pure.DI.Templates)
 
 Pure.DI provides project templates to set up your DI-based project easily. The template exists for the C# language.
 
@@ -11,8 +11,6 @@ The templates require the [.NET SDK](https://dotnet.microsoft.com/download). Run
 If you want to uninstall templates:
 
 ```dotnet new -u Pure.DI.Templates```
-
-The template is a NuGet package distributed over NuGet: [![NuGet](https://buildstats.info/nuget/Pure.DI.Templates)](https://www.nuget.org/packages/Pure.DI.Templates).
 
 ## Basic usage
 
