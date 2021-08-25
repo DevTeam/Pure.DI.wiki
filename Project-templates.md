@@ -1,4 +1,4 @@
-# Project templates [![NuGet](https://buildstats.info/nuget/Pure.DI.Templates)](https://www.nuget.org/packages/Pure.DI.Templates)
+[![NuGet](https://buildstats.info/nuget/Pure.DI.Templates)](https://www.nuget.org/packages/Pure.DI.Templates)
 
 Pure.DI provides project templates to set up your DI-based project easily. The template exists for the C# language.
 
