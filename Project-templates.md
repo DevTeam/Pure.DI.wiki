@@ -1,0 +1,47 @@
+# Project templates
+
+Pure.DI provides project templates to set up your DI-based project easily. The template exists for the C# language.
+
+## How to install the templates
+
+The templates require the [.NET SDK](https://dotnet.microsoft.com/download). Once installed, run the following command to install the templates:
+
+```dotnet new -i Pure.DI.Templates```
+
+If you want to uninstall templates:
+
+```dotnet new -u Pure.DI.Templates```
+
+The template is a NuGet package distributed over NuGet: [![NuGet](https://buildstats.info/nuget/Pure.DI.Templates)](https://www.nuget.org/packages/Pure.DI.Templates).
+
+## Basic usage
+
+To create a new C# DI-based console project from the template, run:
+
+```dotnet new di```
+
+After that, you can run the created application:
+
+```dotnet run```
+
+## Project template specific options
+
+By default, a console application project targeting net5.0 is created. You can specify _-f_ or _--framework_ to change a targeting framework:
+
+```dotnet new di -f netcoreapp3.1```
+
+The option _--classlib_ creates a class library app project targeting _netstandard2.0_ by default:
+
+```dotnet new di --classlib```
+
+The option _-c_ or _--composerName_ sets the name of the "composer" class:
+
+```dotnet new di -c ClockDomain```
+
+By default, a create projects resolve to the highest acceptable stable version of Pure.DI. You can specify this version manually by the option _-v or _--version_:
+
+```dotnet new di -v 1.0.4```
+
+Use the _-h_ or _--help_ option to display all possible arguments with a description and the default values:
+
+```dotnet new di --help```
