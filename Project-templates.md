@@ -4,7 +4,7 @@ Pure.DI provides project templates to set up your DI-based project easily. The t
 
 ## How to install the templates
 
-The templates require the [.NET SDK](https://dotnet.microsoft.com/download). Run the following command to install Pure.DI templates for _dotnet new_:
+The templates require the [.NET SDK](https://dotnet.microsoft.com/download). Run the following command to install [Pure.DI templates](https://buildstats.info/nuget/Pure.DI.Templates) for _dotnet new_:
 
 ```dotnet new -i Pure.DI.Templates```
 
