@@ -43,3 +43,8 @@ By default, a create projects resolve to the highest acceptable stable version o
 Use the _-h_ or _--help_ option to display all possible arguments with a description and the default values:
 
 ```dotnet new di --help```
+
+## Templates list
+
+- _di_ - creates a simple console application
+- _dilib_ - creates a class library using _Pure.DI_, which can be used as a binary dependency from the NuGet package or as a source code dependency as a reference to a project
