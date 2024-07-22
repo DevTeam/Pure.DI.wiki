@@ -6,11 +6,11 @@ Pure.DI provides project templates to set up your DI-based project easily. The t
 
 The templates require the [.NET SDK](https://dotnet.microsoft.com/download). Run the following command to install [Pure.DI templates](https://www.nuget.org/packages/Pure.DI.Templates) for _dotnet new_:
 
-```dotnet new -i Pure.DI.Templates```
+```dotnet new install Pure.DI.Templates```
 
 If you want to uninstall templates:
 
-```dotnet new -u Pure.DI.Templates```
+```dotnet new uninstall Pure.DI.Templates```
 
 ## Basic usage
 
@@ -38,7 +38,7 @@ The option _-c_ or _--composerName_ sets the name of the "composer" class:
 
 By default, a create projects resolve to the highest acceptable stable version of Pure.DI. You can specify this version manually by the option _-v or _--version_:
 
-```dotnet new di -v 1.0.4```
+```dotnet new di -v 1.1.27```
 
 Use the _-h_ or _--help_ option to display all possible arguments with a description and the default values:
 
